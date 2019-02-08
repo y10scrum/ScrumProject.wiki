@@ -116,3 +116,4 @@ Our program features many brand new innovations, to start off, there is a start 
 The Retrospective:
 **Good **- The boys had great communication throughout the process, each knowing what they were supposed to do, and not holding back when not knowing how to code something. In the end, the program had many key functionalities the group originally wanted to implement, and all the structure for the website was completed.
 **Tweek** - The boys
+![](https://raw.githubusercontent.com/y10scrum/ScrumProject/master/DSCF9230.JPG)
