@@ -7,7 +7,15 @@ Team - Adam Manji & Andrew Gajer
 
 Sprint Backlog
 
-Below is a list of our team's
+Below is a list of our team's User Stories:
+
+As a player, I need an easily accessible game with a clean, simple user interface so that I can play the game without frustration or delay.
+
+As a teenager, I need an engaging game and website so that I can get engaged and keep my focus on it.
+
+As a gamer, I need a game with cool mechanics so that I can enjoy the game to its fullest potential.
+
+As a competitor, I need a game with some competition or measurement of achievement so that I feel encouraged to do my best.
 
 Below is a list of our team's Product Backlog for this program:
 - Embed our game into the website interface
