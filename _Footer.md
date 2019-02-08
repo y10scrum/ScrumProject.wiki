@@ -27,10 +27,7 @@ Below is a list of our team's Product Backlog for this program:
 - Use CSS to maintain the theme of our website for all pages
 
 Burndown Chart
-
-_
-_
-_
+![](https://raw.githubusercontent.com/y10scrum/ScrumProject/master/Screen%20Shot%202019-02-08%20at%201.09.24%20PM.png)
 
 
 
