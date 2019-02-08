@@ -111,4 +111,8 @@ James - Implement audio control.
 Demo Product Link: https://y10scrum.github.io/ScrumProject/
 
 Innovations:
-Our program features many brand new innovations, to start off, there is a start screen when the "Game Test" page is first launched, along with a pause option during ![](https://mail.google.com/mail/u/0?ui=2&ik=df02085383&attid=0.1&permmsgid=msg-f:1624190239774366332&th=168a486af1685a7c&view=fimg&sz=s0-l75-ft&attbid=ANGjdJ8RRURkV8_o1smZTxzSTh85tESfcHyCKzHaw_eDAwdsrsfXRu17JxK2VoN7j4ye1TClqD88rbMKNpBC-oPwYZ3pTcpxYjAd5Vl3Lgc7bKT60fX4q_Xcb7fNfwo&disp=emb&realattid=ii_jrkrxwde0)
+Our program features many brand new innovations, to start off, there is a start screen when the "Game Test" page is first launched, along with a pause option during the game if for some unknown reason the player would want to do something other than play the game. Also, there is a scoring system dependent on time, showing the most recent score, the high score, and the current score of the player. For customizability, the player can pick between 7 unique and themed backgrounds, and 3 different characters to play as from their favorite shows and movies.
+
+The Retrospective:
+**Good **- The boys had great communication throughout the process, each knowing what they were supposed to do, and not holding back when not knowing how to code something. In the end, the program had many key functionalities the group originally wanted to implement, and all the structure for the website was completed.
+**Tweek** - The boys
