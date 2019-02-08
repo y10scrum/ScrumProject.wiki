@@ -80,7 +80,7 @@ Andrew - Continue to finish up Html for our pages
 **_Class 4: 3rd Scrum_**
 
 Standup Meeting
-
+https://raw.githubusercontent.com/y10scrum/ScrumProject/master/DSCF9228.JPG
 
 Review of Progress:
 1. Implemented custom backgrounds.
