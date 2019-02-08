@@ -1,4 +1,4 @@
-Class 1: Sprint Planning
+_**Class 1: Sprint Planning**_
 
 Roles:
 Product Owner - Michael Zheng
@@ -24,7 +24,7 @@ _
 
 
 
-Class 2: 1st Scrum
+**_Class 2: 1st Scrum_**
 
 Standup Meeting:
 -Image Here-
