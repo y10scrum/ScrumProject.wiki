@@ -50,7 +50,7 @@ James - Find viable audio tracks and think about how to implement them.
 **_Class 3: 2nd Scrum_**
 
 Standup Meeting
--Image Here-
+https://raw.githubusercontent.com/y10scrum/ScrumProject/master/IMG_2557.JPG
 
 Review of Progress:
 1. Pages have been linked together and all other pages are accessible through one page.
@@ -80,7 +80,7 @@ Andrew - Continue to finish up Html for our pages
 **_Class 4: 3rd Scrum_**
 
 Standup Meeting
--Image Here-
+
 
 Review of Progress:
 1. Implemented custom backgrounds.
