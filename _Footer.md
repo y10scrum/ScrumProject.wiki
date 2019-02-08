@@ -27,4 +27,19 @@ _
 Class 2: 1st Scrum
 
 Standup Meeting:
-![](DSCF9230.JPG)
+-Image Here-
+
+Objective:
+1. Embed our program into our website.
+2. Link together our different pages for maximum accessibility.
+3. Find viable background images and audio tracks for the program.
+
+Who's Doing What?
+
+Michael - Embed the program into the website and link the different pages together.
+
+Adam - Link together different pages for accessibility.
+
+Andrew - Find viable background images for the program.
+
+James - Find viable audio tracks and think about how to implement them.
