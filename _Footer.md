@@ -50,8 +50,7 @@ James - Find viable audio tracks and think about how to implement them.
 **_Class 3: 2nd Scrum_**
 
 Standup Meeting
-https://raw.githubusercontent.com/y10scrum/ScrumProject/master/IMG_2557.JPG
-
+![](https://raw.githubusercontent.com/y10scrum/ScrumProject/master/IMG_2557.JPG)
 Review of Progress:
 1. Pages have been linked together and all other pages are accessible through one page.
 2. The program has been embedded on the "Game Test" page on our website.
@@ -80,7 +79,7 @@ Andrew - Continue to finish up Html for our pages
 **_Class 4: 3rd Scrum_**
 
 Standup Meeting
-https://raw.githubusercontent.com/y10scrum/ScrumProject/master/DSCF9228.JPG
+![](https://raw.githubusercontent.com/y10scrum/ScrumProject/master/DSCF9228.JPG)
 
 Review of Progress:
 1. Implemented custom backgrounds.
@@ -113,9 +112,13 @@ James - Implement audio control.
 Demo Product Link: https://y10scrum.github.io/ScrumProject/
 
 Innovations:
+
 Our program features many brand new innovations, to start off, there is a start screen when the "Game Test" page is first launched, along with a pause option during the game if for some unknown reason the player would want to do something other than play the game. Also, there is a scoring system dependent on time, showing the most recent score, the high score, and the current score of the player. For customizability, the player can pick between 7 unique and themed backgrounds, and 3 different characters to play as from their favorite shows and movies.
 
 The Retrospective:
-**Good **- The boys had great communication throughout the process, each knowing what they were supposed to do, and not holding back when not knowing how to code something. In the end, the program had many key functionalities the group originally wanted to implement, and all the structure for the website was completed.
+
+**Good**- The boys had great communication throughout the process, each knowing what they were supposed to do, and not holding back when not knowing how to code something. In the end, the program had many key functionalities the group originally wanted to implement, and all the structure for the website was completed.
+
 **Tweek** - The boys tried to implement too many functionalities at the beginning of our sprint, which we then needed to trim down to allow ourselves to complete the fundamental functionalities in the given time. Also, the end product features a number of bugs that will be fixed in future updates.
+
 **Jettison** - The boys would need to work on time management, as more stories could've been done if we had managed our time properly and efficiently, also, there were many pages we did not require that we tried to implement as well, taking up a big chunk of our time.
