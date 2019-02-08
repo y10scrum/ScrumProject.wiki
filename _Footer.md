@@ -7,7 +7,9 @@ Team - Adam Manji & Andrew Gajer
 
 Sprint Backlog
 
-Below is a list of our team's User Stories for this program:
+Below is a list of our team's
+
+Below is a list of our team's Product Backlog for this program:
 - Embed our game into the website interface
 - Link our pages together for accessibility
 - Additional audio or a soundtrack
@@ -27,7 +29,7 @@ _
 **_Class 2: 1st Scrum_**
 
 Standup Meeting:
--Image Here-
+![](https://raw.githubusercontent.com/y10scrum/ScrumProject/master/DSCF9230.JPG)
 
 Objective:
 1. Embed our program into our website.
@@ -115,5 +117,5 @@ Our program features many brand new innovations, to start off, there is a start 
 
 The Retrospective:
 **Good **- The boys had great communication throughout the process, each knowing what they were supposed to do, and not holding back when not knowing how to code something. In the end, the program had many key functionalities the group originally wanted to implement, and all the structure for the website was completed.
-**Tweek** - The boys
-![](https://raw.githubusercontent.com/y10scrum/ScrumProject/master/DSCF9230.JPG)
+**Tweek** - The boys tried to implement too many functionalities at the beginning of our sprint, which we then needed to trim down to allow ourselves to complete the fundamental functionalities in the given time. Also, the end product features a number of bugs that will be fixed in future updates.
+**Jettison** - The boys would need to work on time management, as more stories could've been done if we had managed our time properly and efficiently, also, there were many pages we did not require that we tried to implement as well, taking up a big chunk of our time.
