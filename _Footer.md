@@ -33,6 +33,7 @@ Objective:
 1. Embed our program into our website.
 2. Link together our different pages for maximum accessibility.
 3. Find viable background images and audio tracks for the program.
+4. Write up Html
 
 Who's Doing What?
 
@@ -40,6 +41,71 @@ Michael - Embed the program into the website and link the different pages togeth
 
 Adam - Link together different pages for accessibility.
 
-Andrew - Find viable background images for the program.
+Andrew - Find viable background images for the program and write up Html
 
 James - Find viable audio tracks and think about how to implement them.
+
+**_Class 3: 2nd Scrum_**
+
+Standup Meeting
+-Image Here-
+
+Review of Progress:
+1. Pages have been linked together and all other pages are accessible through one page.
+2. The program has been embedded on the "Game Test" page on our website.
+3. A plethora of background images have been found and uploaded to our repository, along with background audio and soundtracks.
+
+Blocking Issues:
+1. Need to debug some CSS that is not redrawing with score and timer.
+2. Will need to research how to implement a start/stop audio system.
+
+Objectives:
+1. Customizable backgrounds within the game.
+2. Implement Audio and soundtracks.
+3. Pause/Start menu for the game.
+4. Debug previous CSS.
+
+Who's Doing What?
+
+Michael - Debug previously coded CSS
+
+Adam - Customizable Backgrounds and Pause & Start Menu
+
+James - Implement Audio and Soundtracks
+
+Andrew - Continue to finish up Html for our pages
+
+**_Class 4: 3rd Scrum_**
+
+Standup Meeting
+-Image Here-
+
+Review of Progress:
+1. Implemented custom backgrounds.
+2. Implemented audio and soundtracks.
+3. Finished up Html
+4. CSS successfully debugged and now working.
+
+Blocking Issues:
+1. Pause & Start menu not allowing for custom backgrounds to be chosen.
+2. No way to pause audio.
+
+Objectives:
+1. Implement Start/Pause menu.
+2. Allow audio control.
+3. Finish Html for the last pages.
+4. Finish Wiki page.
+
+Who's Doing What?
+
+Michael - Finish Html for the last pages and finish up the Wiki.
+
+Adam - Implement Pause/Start menu.
+
+Andrew - Finish up Html for the last pages.
+
+James - Implement audio control.
+
+**_Class 5: Sprint Review & Retrospective_**
+
+Demo Product Link: 
